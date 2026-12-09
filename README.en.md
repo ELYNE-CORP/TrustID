@@ -3,7 +3,7 @@
 **English · [Français](README.md)**
 
 **Proprietary documentation — all rights reserved.** No reuse beyond GitHub platform functions is authorized without the rights holders' written consent. [Rights notice](NOTICE.md).
-[Elyne Corp product map](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Elyne Corp product map](https://github.com/ELYNE-CORP#readme)
 
 TrustID is Elyne Corp's family of local identity and endpoint security products. It combines behavioral signals, system checks, a trust score, and responses governed by the operator's policy.
 
